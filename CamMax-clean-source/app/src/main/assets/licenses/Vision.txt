@@ -1,0 +1,13 @@
+CamMax uses the LiteRT 1.4.1 Android interpreter and the following unmodified MediaPipe model files from Google, under Apache License 2.0. See Apache-2.0.txt. Inference is local. No Tasks telemetry transport is used.
+
+Face landmarks
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20MediaPipe%20Face%20Mesh%20V2.pdf
+face_landmarks_detector.tflite SHA256 C7D54204CE0448474C7F3FA9AF494787C0965CBDD6F20FC72867E43046BD43D5
+
+Palm detection and hand landmarks only, extracted from hand_landmarker.task in
+https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Hand%20Tracking%20%28Lite_Full%29%20with%20Fairness%20Oct%202021.pdf
+hand_detector.tflite SHA256 60D1BF8D70A80ABA35B36290BB2A0E52E784CA2E524937D49EA80E8161A8A384
+hand_landmarks_detector.tflite SHA256 6ACDA74AF3FBF40E68265C20C7394B2BAD81A16A481DCD79AD7A081887C3D6B9
+The gesture classifier from the task bundle is not redistributed. CamMax classifies gestures geometrically.
